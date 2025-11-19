@@ -1,0 +1,111 @@
+# Context Stabilization Module (CSM) – SAFE Evaluation Report
+
+**Version:** 3.0
+**Date:** 2025-11-06
+**Author:** [Your Name or Identifier]
+**License:** SAFE Academic License 2025 (Non-Redistributable, Non-Derivative)
+
+---
+
+## 1. Overview（概要）
+
+The **Context Stabilization Module (CSM)** is a lightweight evaluation framework designed to observe and maintain the **stability of contextual outputs** in language-based systems.
+It provides a safe and consistent method to **analyze consistency and balance** in generated results without relying on any internal design or control processes.
+
+CSMは、言語生成システムの出力に対して**文脈的安定性を観測・評価**するための軽量モジュールです。
+内部設計や制御過程には依存せず、**出力の整合性と安定性を評価**します。
+
+---
+
+## 2. Evaluation Method（評価手法）
+
+CSM operates on six normalized evaluation factors:
+`J_info`, `J_logic`, `J_affect`, `J_norm`, `J_style`, and `J_reflex`.
+Each factor represents a partial dimension of stability.
+The overall contextual stability is calculated as a composite score **J_total**, while **Δφ** expresses the **difference between affective and reflective components**, serving as an observable stability indicator.
+
+CSMは6つの正規化された評価因子に基づいて動作します。
+各因子は出力の部分的な安定性を示し、全体スコア **J_total** に統合されます。
+また、**Δφ値** は「感情的要素と反射的要素の差分」として算出され、**安定性の観測指標**として用いられます。
+
+---
+
+## 3. Stability Range（安定帯域）
+
+The module defines a **target stability range** for Δφ, typically between `0.08` and `0.12`.
+When Δφ remains within this range, the system is considered stable.
+Values below the lower bound indicate excessive fixation, while higher values indicate contextual deviation.
+
+本モジュールは Δφ の**目標安定帯域**を `0.08〜0.12` に設定しています。
+この範囲内では出力が安定状態にあるとみなし、
+下限を下回る場合は過度な固定化、上限を超える場合は文脈の偏りが生じていると判断します。
+
+---
+
+## 4. Visualization（可視化）
+
+The SAFE-CSM demo visualizes:
+
+* Δφ variation across iterations
+* Corresponding J_total transitions
+
+These plots illustrate observable stability without involving any learning or control mechanisms.
+
+SAFE-CSMデモでは以下を可視化します。
+
+* 各反復における Δφ の変動
+* 対応する J_total の推移
+
+これらは学習や制御機能を伴わない、**観測可能な安定挙動**を示します。
+
+---
+
+## 5. Safety Declaration（安全宣言）
+
+This document and its accompanying code belong to the **SAFE disclosure layer**.
+They do **not** include or imply any form of adaptive learning, optimization, or feedback control.
+All parameters (weights, functions, and ranges) are fixed or randomized for demonstration purposes.
+
+本報告書および付属コードは**SAFE開示層**に属します。
+適応学習・最適化・フィードバック制御などの機能は含まれておらず、
+すべてのパラメータ（重み・関数・範囲）はデモンストレーション目的で固定または乱数化されています。
+
+---
+
+## 6. License（ライセンス）
+
+**SAFE Academic License 2025**
+
+* Redistribution or modification of this material is **not permitted** without written consent from the author.
+* This material may be used for **academic reference and evaluation purposes only**.
+* Internal or commercial usage must be covered under a separate **NDA-SAFE agreement**.
+* No part of this framework may be used to reconstruct or infer system-internal logic or control mechanisms.
+
+**SAFEアカデミックライセンス 2025**
+
+* 著者の書面による承諾なしに再配布・改変を行うことはできません。
+* 本資料は**学術的な参照および評価目的**にのみ使用可能です。
+* 商用・内部利用には別途 **NDA-SAFE契約**が必要です。
+* 本モジュールのいかなる部分も、システム内部の制御や処理機構の再構成・推論に使用してはなりません。
+
+---
+
+## 7. Reference Implementation（参照実装）
+
+A Python implementation `CSM_SAFE_demo.py` is provided for demonstration.  
+It visualizes Δφ and J_total trends over multiple iterations.  
+No adaptive or generative mechanism is present.
+
+デモ用のPython実装 `CSM_SAFE_demo.py` を添付しています。  
+このコードはΔφとJ_totalの推移を可視化するのみで、  
+学習的・生成的処理は含みません。
+
+---
+
+## 8. Contact（連絡先）
+
+For research collaboration or SAFE licensing inquiries, contact:
+`[jordan.capri.1231@gmail.com/ジョダ（joda）]`
+
+研究協力やSAFEライセンスに関するお問い合わせは以下へご連絡ください：
+`[jordan.capri.1231@gmail.com/ジョダ（joda）]`

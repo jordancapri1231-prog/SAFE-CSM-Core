@@ -1,0 +1,41 @@
+────────────────────────────────────────────
+PROJECT TITLE:
+Context Stabilization Module (CSM) – SAFE Evaluation Framework
+
+VERSION:
+3.0 (Final SAFE Release)
+
+AUTHOR / REPRESENTATIVE:
+[ジョダ（joda）]
+
+DATE OF PUBLICATION:
+2025-11-06
+
+ABSTRACT:
+The Context Stabilization Module (CSM) provides an open, non-adaptive framework
+for evaluating contextual stability in generated text systems.
+It focuses on quantifying balance and consistency through controlled observation
+of multiple normalized evaluation factors (J_info, J_logic, J_affect, J_norm,
+J_style, J_reflex) and their aggregate stability score (J_total).
+All parameters are fixed or randomized for demonstration, ensuring full SAFE compliance.
+
+KEYWORDS:
+context stability, evaluation framework, language models, SAFE disclosure, output consistency
+
+FILES INCLUDED:
+
+* CSM_SAFE_Report_v3.txt
+* CSM_SAFE_demo.py
+* CSM_output_plot.png
+* LICENSE_SAFE.txt
+
+DISCLOSURE TYPE:
+SAFE layer – observation and evaluation only (no control or generative mechanisms)
+
+CONTACT:
+[jordan.capri.1231@gmail.com]
+
+NOTES:
+This registration ensures time-stamped authorship and SAFE disclosure certification
+for academic citation and future collaborative verification.
+────────────────────────────────────────────
